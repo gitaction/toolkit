@@ -25,9 +25,9 @@
     "eslint-plugin-github": "^2.0.0",
     "eslint-plugin-jest": "^22.5.1",
     "flow-bin": "^0.115.0",
-    "jest": "^25.1.0",
+    "jest": "^30.0.5",
     "jest-circus": "^24.7.1",
-    "lerna": "^3.18.4",
+    "lerna": "^8.2.3",
     "prettier": "^1.19.1",
     "ts-jest": "^25.4.0",
     "typescript": "^3.7.4"
